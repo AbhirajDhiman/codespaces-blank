@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Simon Says Game</title>
+</head>
+<body>
+    <div class="header">
+        <h1>Simon Says</h1>
+        <div class="score-section">
+            <div class="score-display">
+                <span class="score-label">Level:</span>
+                <span class="score-value" id="level">0</span>
+            </div>
+            <div class="score-display">
+                <span class="score-label">Score:</span>
+                <span class="score-value" id="score">0</span>
+            </div>
+        </div>
+    </div>
+    
+    <h2 id="status">Press START or Any Key to Begin</h2>
+    
+    <div class="game-container">
+        <div class="first-row">
+            <div class="btn first" id="red"></div>
+            <div class="btn second" id="blue"></div>
+        </div>
+        <div class="sec-row">
+            <div class="btn third" id="yellow"></div>
+            <div class="btn fourth" id="purple"></div>
+        </div>
+    </div>
+    
+    <div class="controls">
+        <button class="btn-start" id="startBtn">START</button>
+        <button class="btn-reset" id="resetBtn">RESET</button>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
